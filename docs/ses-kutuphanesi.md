@@ -1,8 +1,8 @@
 # Ses kütüphanesi
 
-[Dinleme odasını aç](../voices.html). Dili seçip bir sese tıkla. Dinleme örnekleri paketin içindedir ve çevrimdışı açılır. Her satırda gördüğün kimliği kopyalayıp karakterin bölüm notlarına yaz. Aynı Chatterbox karakterinin Türkçe ve Almanca kayıtları aynı `identity` alanını taşır. Piper seslerinde özgün konuşmacı numarası korunur. [Kaynaklar, ticari kullanım ve atıf](../examples/voice-library/CREDITS.md)
+[Dinleme odasını aç](../voices.html). Dili seçip bir sese tıkla. Dinleme örnekleri paketin içindedir ve çevrimdışı açılır. Her satırda gördüğün kimliği kopyalayıp karakterin bölüm notlarına yaz. Aynı Chatterbox karakterinin farklı dillerdeki kayıtları aynı `identity` alanını taşır. Piper seslerinde özgün konuşmacı numarası korunur. [Kaynaklar, ticari kullanım ve atıf](../examples/voice-library/CREDITS.md)
 
-Bu sürümde 142 farklı ses ve 169 dinleme örneği bulunur. Türkçe 28, İngilizce 109, Almanca 29 ve İspanyolca 3 örnek vardır. Türkçe ile Almancada ortak 27 sentetik kimlik iki dilde denenebilir. Her son MP3 açılıp ses sinyali denetlendi. Yerel Whisper small, kayıtlardaki sözcükleri yazılı örnekle eşleştirdi. Bu kontrol oyunculuk, doğallık ve bölüme uygunluk için dinleyici tercihi vermez.
+Bu sürümde 146 farklı ses ve 201 dinleme örneği bulunur. Türkçe 28, İngilizce 109, Almanca 29 ve İspanyolca 35 örnek vardır. İspanyolca listesinde 28 mevcut karakterin yeni okuması ve 7 İspanyolca profil bulunur. Her son MP3 açılıp ses sinyali denetlendi. Yerel Whisper small, kayıtlardaki sözcükleri yazılı örnekle eşleştirdi. Bu kontrol oyunculuk, doğallık ve bölüme uygunluk için dinleyici tercihi vermez.
 
 ## Seçtiğin sesle yeni replik
 
@@ -19,7 +19,15 @@ python tools/get_voice_model.py en_GB-vctk-medium --models build/models
 
 Linux veya macOS üzerinde sanal ortamın Python yolu `.voices-venv/bin/python` olur. Galeride seçilen sesin üstünde model adı yer alır. Sabit model sürümleri ve dosya özetleri [model listesinde](../examples/voice-library/piper-models.json) tutulur.
 
-**Chatterbox Multilingual V3** ile sentetik karakterleri Türkçe veya Almanca konuşturabilirsin. Yerel V3 model dosyalarının bulunduğu klasörü ve Chatterbox ortamının Python yorumlayıcısını kullan. Seçilen sesin referans WAV'ı pakettedir. Daha önce kurulmamış bir makinede gereken sürümler [ses provası kılavuzunda](../examples/voices/README.md) yer alır. [Sabit model sürümü](https://huggingface.co/ResembleAI/chatterbox/tree/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18)
+**İspanyolca** için [dinleme odasını doğrudan aç](../voices.html#es). Aldo'yu Piper ile kullanmak için `python tools/get_voice_model.py es_MX-ald-medium --models build/models` komutunu çalıştır ve ses kimliği olarak `es-ald` seç. Dora ve Alex için yerel Kokoro ortamı gerekir. Paketli örnekleri dinlerken bu kurulumların hiçbiri gerekmez.
+
+Kokoro için kullanılan sürüm `kokoro==0.9.4`. [Kokoro-82M sürümünden](https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987) bir klasöre `config.json`, `kokoro-v1_0.pth` ve `voices/ef_dora.pt` veya `voices/em_alex.pt` dosyasını al. Üretim çevrimdışı çalışır.
+
+```powershell
+python tools/speak.py --voice es-ef-dora --models "D:/modeller/kokoro" --text "Mira, el tren ya viene." --out build/dora-es.wav
+```
+
+**Chatterbox Multilingual V3** ile sentetik karakterleri Türkçe, Almanca veya İspanyolca konuşturabilirsin. Yerel V3 model dosyalarının bulunduğu klasörü ve Chatterbox ortamının Python yorumlayıcısını kullan. Seçilen sesin referans WAV'ı pakettedir. Daha önce kurulmamış bir makinede gereken sürümler [ses provası kılavuzunda](../examples/voices/README.md) yer alır. [Sabit model sürümü](https://huggingface.co/ResembleAI/chatterbox/tree/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18)
 
 ```powershell
 python tools/speak.py --voice tr-ses-k02 --seed 734 --models "D:/modeller/chatterbox" --text "Bugün biraz erken geldim." --out build/duru.wav
@@ -37,4 +45,4 @@ Kataloğa yeni kimlik veya örnek eklerken `voices.json` girdisini ve son MP3 do
 
 ## English
 
-Open the [offline gallery](../voices.html?lang=en), choose a language and click a voice to hear its audition. Copy its ID into your episode cast. The Piper commands above install the engine, fetch one checksum-verified model and render a new line locally. For Chatterbox, run the second command with your v3 environment and local model folder. The two language versions of a synthetic character share an identity. [Credits and reuse](../examples/voice-library/CREDITS.md)
+Open the [offline gallery](../voices.html?lang=en), choose a language and click a voice to hear its audition. Copy its ID into your episode cast. The Piper commands above install the engine, fetch one checksum-verified model and render a new line locally. For Chatterbox, run the second command with your v3 environment and local model folder. Language versions of the same synthetic character share an identity. [Credits and reuse](../examples/voice-library/CREDITS.md)

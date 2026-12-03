@@ -30,11 +30,29 @@ def piper_line(model, text, speaker, target):
         model.synthesize_wav(text, wav, syn_config=SynthesisConfig(speaker_id=speaker))
 
 
+def kokoro_line(folder, row, text, target):
+    os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
+    import soundfile as sf
+    import torch
+    from kokoro import KModel, KPipeline
+
+    torch.set_num_threads(3)
+    repo = "hexgrad/Kokoro-82M"
+    model = KModel(repo_id=repo, config=str(folder / "config.json"),
+                   model=str(folder / "kokoro-v1_0.pth")).to("cpu").eval()
+    pipeline = KPipeline(lang_code="e", repo_id=repo, model=model, device="cpu")
+    voice = folder / "voices" / (row["source_voice"] + ".pt")
+    chunks = [part.audio for part in pipeline(text, voice=str(voice)) if part.audio is not None]
+    if not chunks:
+        raise ValueError("Kokoro returned no audio for this line.")
+    sf.write(target, torch.cat(chunks).detach().numpy(), 24000)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--voice", required=True)
     parser.add_argument("--text", required=True)
-    parser.add_argument("--models", type=Path, required=True, help="Piper model root or local Chatterbox v3 folder")
+    parser.add_argument("--models", type=Path, required=True, help="Piper model root, Kokoro-82M folder or Chatterbox v3 folder")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=731, help="Chatterbox performance seed")
     args = parser.parse_args()
@@ -50,6 +68,8 @@ def main():
         if row["engine"] == "Piper":
             model = row["model"]
             piper_line(load_piper(args.models / model / (model + ".onnx")), args.text, row["speaker"], dest)
+        elif row["engine"] == "Kokoro":
+            kokoro_line(args.models, row, args.text, dest)
         else:
             os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
             import soundfile as sf

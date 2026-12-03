@@ -4,7 +4,8 @@
   const labels = {tr:['Türkçe','Turkish'], en:['İngilizce','English'], de:['Almanca','German'], es:['İspanyolca','Spanish']};
   const t = (tr,en) => document.documentElement.lang === 'en' ? en : tr;
   const pageSize = 10;
-  let language = 'tr', page = 0, active;
+  const filterFromUrl = () => Object.hasOwn(labels, location.hash.slice(1)) ? location.hash.slice(1) : 'tr';
+  let language = filterFromUrl(), page = 0, active;
   function choose(row, play) {
     if (!row) return;
     const changed = active !== row;
@@ -32,7 +33,7 @@
       const b = document.createElement('button');
       b.textContent = t(...names) + ' · ' + voices.filter(v => v.lang === lang).length;
       b.setAttribute('aria-pressed', String(lang === language));
-      b.onclick = () => { language = lang; page = 0; by('query').value = ''; draw(); };
+      b.onclick = () => { selectLanguage(lang); location.hash = lang; };
       by('filters').append(b);
     }
     by('rows').replaceChildren();
@@ -53,6 +54,16 @@
     if (filtered.length) choose(filtered.includes(active) ? active : filtered[page*pageSize],false);
     else { by('player').pause(); }
   }
+  function selectLanguage(lang) {
+    language = lang;
+    page = 0;
+    by('query').value = '';
+    draw();
+  }
+  window.addEventListener('hashchange', () => {
+    const lang = filterFromUrl();
+    if (lang !== language) selectLanguage(lang);
+  });
   by('query').oninput = () => { page = 0; draw(); };
   by('prev').onclick = () => { page--; draw(); };
   by('next').onclick = () => { page++; draw(); };
