@@ -4,6 +4,8 @@ Local stick-figure animation skills for Codex and Claude Code. Open [the studio]
 
 Play the [45-second Turkish short](examples/yagmur-bayragi.mp4), listen to the [two new readings](index.html?lang=en#ses), and switch between video and isolated dialogue. Each reading uses its own mouth timing. The full-length film keeps its original performance. A saved pick stays in your browser.
 
+[Audition the voice library](voices.html?lang=en) · [Render a new line](docs/ses-kutuphanesi.md) · [Credits](examples/voice-library/CREDITS.md)
+
 ## Run locally
 
 Install Python 3.10+, FFmpeg and ffprobe. Set `FFMPEG`, `FFPROBE` or `CHROMIUM_PATH` if binaries are outside your path or you wish to use an existing Chromium. The first Playwright setup can download its browser. Playback and example rendering use local files.

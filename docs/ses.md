@@ -10,3 +10,5 @@
 4. `index.html#ses` bölümünde iki kaydı önce yalnız sesle, sonra görüntüyle dinle. “Bu yorumu seç” tercihi tarayıcıda tutar. Son miksajda müzik ve efektleri konuşmayla birlikte denetle. İki deneme de eğreti gelirse ilk sorunlu kelimeyi ve zamanını not edip yalnız o repliği yeniden üret.
 
 Yeni bir dil için aynı adımları o dilin konuşmacısı ve dudak sesleriyle tekrarla. Bu sürümün ses provası Türkçedir. Hazır 45 saniyelik film, provalardan önceki seslendirmeyi taşır.
+
+Oyuncu seçimi için [ses kütüphanesini aç](../voices.html). Aynı dilde birkaç tınıyı karşılaştır. Ses kimliğini oyuncu listesine ekleyip [yerel üretim komutuyla](ses-kutuphanesi.md) karaktere ait yeni repliği kaydet.

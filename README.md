@@ -4,6 +4,7 @@ Giyimli çöp adamlarla yerel kısa film üretimi için Codex ve Claude Code ski
 
 ZIP'i bir klasöre çıkar ve `index.html` dosyasına çift tıkla. GitHub'ın dosya görünümünde HTML kaynak kodu görünür. Sayfa yerel dosya olarak veya herhangi bir statik web sunucusunda çalışır.
 
+- [Ses kütüphanesini aç](voices.html) · [Ses seçimi ve yeni replik üretimi](docs/ses-kutuphanesi.md) · [Kullanım koşulları](examples/voice-library/CREDITS.md)
 - [Yağmur Bayrağı](examples/yagmur-bayragi.mp4) — Türkçe, 45 saniye, 1080 × 1920, 30 kare/sn. [Düzenlenebilir bölüm](episodes/yagmur-bayragi) ve [Türkçe SRT](episodes/yagmur-bayragi/Yagmur_Bayragi.tr.srt) pakete dahildir.
 - [Ses provası](index.html#ses) — Aynı kısa sahnenin iki yeni Türkçe okuması. Sesi ve görüntüyü ayrı değerlendir. Seçim bu tarayıcıda saklanır.
 - [Codex kurulumu](codex/kurulum.html) · [Claude Code kurulumu](claude/kurulum.html) · [Hareket](docs/hareket.md) · [Ses oyunculuğu](docs/ses.md)

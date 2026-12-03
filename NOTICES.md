@@ -7,3 +7,5 @@
 - Ses provalarındaki sentetik referansların kaynağı Efe Görkem Ümit Animation Studio ses kütüphanesidir. Duru (ses-k02) ve Eren (ses-e02) örneklerinden yeni Türkçe replikler sentezlendi. Örnek kütüphanenin medya lisansı [CC BY 4.0](licenses/CC-BY-4.0.txt). Referanslar ve değişiklikler [ses provası kaynaklarında](examples/voices/README.md) belirtilir.
 
 Buradaki üçüncü taraf lisansları kendi bileşenlerine aittir. Yeni film, site ve özgün dosyalar için bu dağıtımda ayrıca bir açık kaynak veya medya lisansı tanımlanmamıştır.
+
+Ses kataloğunun dinleme dosyaları ve bunların ses referansları için kapsam, kaynaklar ve atıflar [ses kütüphanesi bildirimlerinde](examples/voice-library/CREDITS.md) bulunur.
