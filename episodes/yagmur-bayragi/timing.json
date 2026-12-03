@@ -1,0 +1,66 @@
+[
+  {
+    "id": "y0",
+    "character": "eda",
+    "start": 0.7,
+    "text": "Yetişiyorum!",
+    "language": "tr",
+    "end": 1.7456666666666667
+  },
+  {
+    "id": "y1",
+    "character": "can",
+    "start": 5.15,
+    "text": "Elim hazır!",
+    "language": "tr",
+    "end": 6.3654166666666665
+  },
+  {
+    "id": "y2",
+    "character": "eda",
+    "start": 10.9,
+    "text": "Koşmaya başla!",
+    "language": "tr",
+    "end": 12.078416666666667
+  },
+  {
+    "id": "y3",
+    "character": "can",
+    "start": 16.5,
+    "text": "Buraya mı basıyoruz?",
+    "language": "tr",
+    "end": 17.73795833333333
+  },
+  {
+    "id": "y4",
+    "character": "eda",
+    "start": 24.5,
+    "text": "Sakın bırakma!",
+    "language": "tr",
+    "end": 25.998791666666666
+  },
+  {
+    "id": "y5",
+    "character": "can",
+    "start": 29.9,
+    "text": "Birlikte koşalım!",
+    "language": "tr",
+    "end": 31.053416666666664
+  },
+  {
+    "id": "y6",
+    "character": "eda",
+    "start": 37.5,
+    "text": "Bir damla bile ıslanmadık.",
+    "language": "tr",
+    "end": 39.592875
+  },
+  {
+    "id": "y7",
+    "character": "can",
+    "start": 43.15,
+    "text": "İyi sulandık.",
+    "language": "tr",
+    "end": 44.27020833333333
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "title": "Yağmur Bayrağı",
+  "duration": 45,
+  "filename": "Yagmur_Bayragi_TR_45s.mp4",
+  "page": "episodes/yagmur-bayragi/scene.html",
+  "output_directory": "build/yagmur-bayragi",
+  "timing": "episodes/yagmur-bayragi/timing.json",
+  "characters": [
+    "eda",
+    "can"
+  ],
+  "audio_master": "episodes/yagmur-bayragi/master.m4a",
+  "renderer": "Kodla Çiz Toon, yerel SDXL parkı ve dünya koordinatında pist ve şemsiye",
+  "review_frames": [
+    53,
+    160,
+    337,
+    459,
+    616,
+    909,
+    1077,
+    1250
+  ],
+  "geometry_checks": [
+    {
+      "metric": "holder",
+      "start": 0,
+      "end": 44.97,
+      "max": 0.001
+    },
+    {
+      "metric": "jointGrip",
+      "start": 15.6,
+      "end": 44.97,
+      "max": 0.001
+    },
+    {
+      "metric": "soleDrift",
+      "start": 0.034,
+      "end": 44.97,
+      "max": 0.001
+    },
+    {
+      "min": 0.126,
+      "start": 0,
+      "metric": "freeHandClear",
+      "end": 19.85
+    }
+  ],
+  "acting_review": [
+    {
+      "label": "Ilk kosu",
+      "frames": [
+        273,
+        277,
+        280,
+        282,
+        285,
+        289
+      ]
+    },
+    {
+      "label": "Iki kosucu",
+      "frames": [
+        391,
+        395,
+        398,
+        401,
+        404,
+        407
+      ]
+    },
+    {
+      "label": "Alis / tutus",
+      "frames": [
+        432,
+        443,
+        450,
+        458,
+        465,
+        474
+      ]
+    },
+    {
+      "label": "Dugme / acilma",
+      "frames": [
+        577,
+        586,
+        595,
+        601,
+        606,
+        615
+      ]
+    },
+    {
+      "label": "Ortak tempo",
+      "frames": [
+        913,
+        916,
+        919,
+        922,
+        925,
+        928
+      ]
+    },
+    {
+      "label": "Finis",
+      "frames": [
+        1045,
+        1055,
+        1065,
+        1072,
+        1078,
+        1089
+      ]
+    },
+    {
+      "label": "Su cebi",
+      "frames": [
+        1179,
+        1190,
+        1212,
+        1225,
+        1231,
+        1239
+      ]
+    },
+    {
+      "label": "Islandilar",
+      "frames": [
+        1239,
+        1244,
+        1249,
+        1254,
+        1264,
+        1297
+      ]
+    }
+  ],
+  "mouth": "episodes/yagmur-bayragi/mouth.json"
+}

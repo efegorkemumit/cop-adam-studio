@@ -1,0 +1,10 @@
+/build/
+/.venv/
+/.voices-venv/
+/.agents/
+/.claude/
+__pycache__/
+*.py[cod]
+.env
+runtime.local.json
+/examples/voices/work/

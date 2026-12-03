@@ -1,0 +1,11 @@
+{
+  "id": "ses-k02",
+  "name": "Duru",
+  "kind": "synthetic",
+  "source_voice": "af_bella",
+  "source_collection": "Efe Görkem Ümit Animation Studio",
+  "sample": "tr.wav",
+  "sha256": "0885f3222ce2c68a45773e0349cc755c610b0bf612de6c103e5e28587ba80c3b",
+  "text": "Merhaba! Bugün birlikte küçük bir maceraya çıkıyoruz. Hazır mısın? Önce etrafına dikkatlice bak. Belki de aradığımız cevap, düşündüğümüzden çok daha yakındadır.",
+  "license": "CC BY 4.0"
+}

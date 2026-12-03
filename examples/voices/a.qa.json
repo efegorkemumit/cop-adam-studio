@@ -1,0 +1,40 @@
+{
+  "frames": 270,
+  "rate": 30,
+  "full_decode": true,
+  "voice_frames": [
+    {
+      "closed": 5,
+      "open": 8,
+      "rest_closed": 242,
+      "round": 5,
+      "wide": 10
+    },
+    {
+      "closed": 2,
+      "open": 13,
+      "rest_closed": 236,
+      "round": 7,
+      "wide": 12
+    }
+  ],
+  "video_sha256": "fde7b0092cce5311022fefbd85f7a353f5084b66e127b584856cc922dd58a4e6",
+  "audio_sha256": "2426debca88c5de6a6ee15deb19e72052ee7cb6cdbda9b56c8613bcd8b4aab58",
+  "mux_validation": [
+    {
+      "character": "eda",
+      "wav_mux_offset_samples": 0,
+      "correlation": 0.99999
+    },
+    {
+      "character": "can",
+      "wav_mux_offset_samples": 0,
+      "correlation": 0.99996
+    }
+  ],
+  "size": [
+    540,
+    960
+  ],
+  "duration": 9.0
+}

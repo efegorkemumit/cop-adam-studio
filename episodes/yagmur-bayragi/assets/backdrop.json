@@ -1,0 +1,9 @@
+{
+  "prompt": "Beautiful storybook illustration of a leafy Turkish neighborhood park beside a small athletics ground, distant pastel apartment rooftops visible between tall poplars and umbrella pines, subtle rainclouds parting over a distant hillside, pale warm sunlight at left and soft blue-grey cloud at right, panoramic side elevation, wet garden greenery and stone arches, atmospheric gouache and pencil edges, vintage sports poster lithography, quiet park painted panorama. No people. No characters. Detailed architecture, landscape composition.",
+  "seed": 3803,
+  "model": {
+    "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "license": "CreativeML Open RAIL++-M"
+  }
+}

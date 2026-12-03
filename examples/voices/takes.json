@@ -1,0 +1,42 @@
+{
+  "a": {
+    "eda": {
+      "voice": "ses-k02",
+      "name": "Duru",
+      "prompt": "Bak! Yağmur bitti!",
+      "seed": 406,
+      "exaggeration": 0.68,
+      "temperature": 0.69,
+      "start": 0.68
+    },
+    "can": {
+      "voice": "ses-e02",
+      "name": "Eren",
+      "prompt": "Bunu söylemeyecektin!",
+      "seed": 718,
+      "exaggeration": 0.56,
+      "temperature": 0.64,
+      "start": 6.05
+    }
+  },
+  "b": {
+    "eda": {
+      "voice": "ses-k02",
+      "name": "Duru",
+      "prompt": "Bak, yağmur bitti.",
+      "seed": 104,
+      "exaggeration": 0.29,
+      "temperature": 0.53,
+      "start": 0.91
+    },
+    "can": {
+      "voice": "ses-e02",
+      "name": "Eren",
+      "prompt": "Bunu... söylemeyecektin.",
+      "seed": 952,
+      "exaggeration": 0.26,
+      "temperature": 0.56,
+      "start": 6.31
+    }
+  }
+}
